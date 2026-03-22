@@ -1,0 +1,6 @@
+C:\Users\manue\Desktop\LIVROS UNIVRSITARIOS\Tarefa1\Tarefa1\bin\Debug\Tarefa1.exe.config
+C:\Users\manue\Desktop\LIVROS UNIVRSITARIOS\Tarefa1\Tarefa1\bin\Debug\Tarefa1.exe
+C:\Users\manue\Desktop\LIVROS UNIVRSITARIOS\Tarefa1\Tarefa1\bin\Debug\Tarefa1.pdb
+C:\Users\manue\Desktop\LIVROS UNIVRSITARIOS\Tarefa1\Tarefa1\obj\Debug\Tarefa1.csprojResolveAssemblyReference.cache
+C:\Users\manue\Desktop\LIVROS UNIVRSITARIOS\Tarefa1\Tarefa1\obj\Debug\Tarefa1.exe
+C:\Users\manue\Desktop\LIVROS UNIVRSITARIOS\Tarefa1\Tarefa1\obj\Debug\Tarefa1.pdb
